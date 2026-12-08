@@ -1,13 +1,13 @@
 {
   "contract_profile": "registryops-contract-2026-07",
-  "publication_id": "phase2-000303",
+  "publication_id": "phase2-000304",
   "publication_line": "phase2",
-  "generated_at": "2026-12-07T16:25:38Z",
+  "generated_at": "2026-12-08T19:23:26Z",
   "anchored_object": "integrity/merkle_root.txt",
   "journal_path": "journal/events.jsonl",
-  "event_count": 1723,
-  "events_sha256": "8898ed9542d54ed50aabce2645b7609316a243ab1a936f85fd00107a88879300",
-  "merkle_root_sha256": "f1d3369facd7ada2971a96eff26319f84e3c8075a62ee8201728a6f04953d3f4",
+  "event_count": 1733,
+  "events_sha256": "570c0013fd0979ffb082c742c56ddc7cc0fd0d80343411d6d894ebee44bb4668",
+  "merkle_root_sha256": "6a44416aef7435f812834449407432a7a37e832294f376be2e9efb865ae9ccf2",
   "leaf_hash_rule": "sha256(utf8(raw_journal_line_without_trailing_lf))",
   "leaf_order": "journal_file_line_order"
 }
