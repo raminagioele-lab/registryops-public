@@ -2114,6 +2114,12 @@
       "protection_status": "immutable_from_publication",
       "recorded_at": "2026-12-16T13:23:42Z",
       "tree_sha256": "66e27a7b25a8b3e6a40c902d4398f013495c52f101be1128e37cb2ec5c53d846"
+    },
+    "phase2-000312": {
+      "contract_profile": "registryops-contract-2026-07",
+      "protection_status": "immutable_from_publication",
+      "recorded_at": "2026-12-17T16:24:32Z",
+      "tree_sha256": "10d6141a1b828769d0aedabe2717689382e35c82ebe1a3dd848af50c75e371c8"
     }
   },
   "transition_publication_id": "phase2-000092"
