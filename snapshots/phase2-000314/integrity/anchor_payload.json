@@ -1,0 +1,13 @@
+{
+  "contract_profile": "registryops-contract-2026-07",
+  "publication_id": "phase2-000314",
+  "publication_line": "phase2",
+  "generated_at": "2026-12-19T20:23:31Z",
+  "anchored_object": "integrity/merkle_root.txt",
+  "journal_path": "journal/events.jsonl",
+  "event_count": 1833,
+  "events_sha256": "c860a652ed875e5b8ae95d36d3538e16da6ca7e03113bf6e89edf48bdab188d7",
+  "merkle_root_sha256": "cbfd067c31d69737434ef0d5a120337c837be962765f4597a10787d045ea4586",
+  "leaf_hash_rule": "sha256(utf8(raw_journal_line_without_trailing_lf))",
+  "leaf_order": "journal_file_line_order"
+}
