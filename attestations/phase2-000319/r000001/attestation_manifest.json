@@ -1,0 +1,17 @@
+{
+  "anchor_ots_path": "anchor.ots",
+  "anchor_ots_sha256": "6376025d0225ac0dd45e4aa8dbbc3704cf4fe10b9d2e9fde744ba54fa4fa7631",
+  "contract_profile": "registryops-contract-2026-07",
+  "created_at": "2026-12-25T16:24:20Z",
+  "details": "OTS proof revision is available; external Bitcoin verification remains pending.",
+  "last_verified_at": null,
+  "previous_revision_manifest_sha256": null,
+  "publication_id": "phase2-000319",
+  "revision_id": "r000001",
+  "snapshot_events_sha256": "fd617e9a3cceb6689b14a399b2c60c2608b594e09f436434fd9ebed44422225c",
+  "snapshot_merkle_root_sha256": "148d98c15fa332a15b779f693d4ed4366c82080847f09f3608daa4733367ba55",
+  "status": "ots_present_unverified",
+  "verification_method": null,
+  "verification_result": null,
+  "verification_target": null
+}
