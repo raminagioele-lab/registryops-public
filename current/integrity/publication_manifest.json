@@ -1,12 +1,12 @@
 {
   "contract_profile": "registryops-contract-2026-07",
-  "publication_id": "phase2-000319",
+  "publication_id": "phase2-000320",
   "publication_line": "phase2",
   "publication_status": "canonical",
-  "published_at": "2026-12-25T09:25:08Z",
-  "event_count": 1883,
-  "events_sha256": "fd617e9a3cceb6689b14a399b2c60c2608b594e09f436434fd9ebed44422225c",
-  "merkle_root_sha256": "148d98c15fa332a15b779f693d4ed4366c82080847f09f3608daa4733367ba55",
+  "published_at": "2026-12-26T12:26:31Z",
+  "event_count": 1893,
+  "events_sha256": "78e9648ee47457a67f5bca089ddc0b8891642297073bdf1dcbf462eca3dfebf0",
+  "merkle_root_sha256": "48d23ef26dc8c52d1d282263c1db37d657bf1862a841891b83daa019bdf4e8bf",
   "journal_path": "journal/events.jsonl",
   "proof_status_path": "integrity/proof_status.json"
 }
