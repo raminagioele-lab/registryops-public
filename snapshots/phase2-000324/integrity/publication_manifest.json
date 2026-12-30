@@ -1,0 +1,12 @@
+{
+  "contract_profile": "registryops-contract-2026-07",
+  "publication_id": "phase2-000324",
+  "publication_line": "phase2",
+  "publication_status": "canonical",
+  "published_at": "2026-12-30T23:23:54Z",
+  "event_count": 1933,
+  "events_sha256": "3b062ce0c0902b5f49ac65911dca72a65682a205b6c27b0061ea9461aa89a9e8",
+  "merkle_root_sha256": "a6d05351730f9db0cd302e680f88feacbb5fef716ba67e76503eaeb8ec37ab0a",
+  "journal_path": "journal/events.jsonl",
+  "proof_status_path": "integrity/proof_status.json"
+}
